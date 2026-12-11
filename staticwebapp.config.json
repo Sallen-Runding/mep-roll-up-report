@@ -1,0 +1,8 @@
+{
+  "routes": [
+    { "route": "/CLAUDE.md", "statusCode": 404 },
+    { "route": "/ops/*", "statusCode": 404 },
+    { "route": "/.claude/*", "statusCode": 404 },
+    { "route": "/MEP_PE_Deal_Scout_Commercial_PROOF.pdf", "statusCode": 404 }
+  ]
+}
